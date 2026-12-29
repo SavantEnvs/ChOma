@@ -1,0 +1,9 @@
+project: savantenvs/ChOma
+target: fuzz_superblob
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_superblob/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_superblob
+    libfuzzer: true
+    timeout: 5

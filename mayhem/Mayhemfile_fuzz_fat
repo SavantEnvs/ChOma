@@ -1,0 +1,9 @@
+project: savantenvs/ChOma
+target: fuzz_fat
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_fat/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_fat
+    libfuzzer: true
+    timeout: 5
